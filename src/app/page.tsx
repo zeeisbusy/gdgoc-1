@@ -76,9 +76,18 @@ export default function Home() {
         </div>
 
         {/* BESTSELLER PRODUCTS */}
-        <h2 className="text-[#252B42] font-bold text-2xl tracking-[0.1px] mb-6">
-          BESTSELLER PRODUCTS
-        </h2>
+        <div className="text-center">
+          <h2 className="text-[#252B42] font-bold text-2xl tracking-[0.1px] mb-2 inline-block">
+            BESTSELLER PRODUCTS
+          </h2>
+          <Image
+            src="/Rectangle 1.svg"
+            alt="underline"
+            width={1042}
+            height={2}
+            className="mx-auto"
+          />
+        </div>
 
         <div className="mx-auto mb-24" style={{ width: "1049px" }}>
           <div

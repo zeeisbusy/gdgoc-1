@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { FaUser, FaSearch, FaShoppingCart, FaHeart } from "react-icons/fa";
 
-const MainNavbar = () => {
+const Navbar = () => {
   return (
     <nav className="bg-white py-6 border-b border-[#E5E5E5]">
       <div className="mx-auto max-w-[1440px] flex justify-between items-center px-4">
@@ -14,17 +14,17 @@ const MainNavbar = () => {
 
         {/* Menu */}
         <ul className="flex items-center gap-[40px] text-[16px] font-medium leading-none">
-          <li><Link href="/" className="text-[#252B42]">Home</Link></li>
+          <li><Link href="/" className="text-[#737373]">Home</Link></li>
 
           <li className="flex items-center gap-1">
             <Link href="/shop" className="text-[#252B42]">Shop</Link>
             <span className="text-[#252B42] text-[14px]">▼</span>
           </li>
 
-          <li><Link href="/about" className="text-[#252B42]">About</Link></li>
-          <li><Link href="/blog" className="text-[#252B42]">Blog</Link></li>
-          <li><Link href="/contact" className="text-[#252B42]">Contact</Link></li>
-          <li><Link href="/pages" className="text-[#252B42]">Pages</Link></li>
+          <li><Link href="/about" className="text-[#737373]">About</Link></li>
+          <li><Link href="/blog" className="text-[#737373]">Blog</Link></li>
+          <li><Link href="/contact" className="text-[#737373]">Contact</Link></li>
+          <li><Link href="/pages" className="text-[#737373]">Pages</Link></li>
         </ul>
 
         {/* Right actions */}
@@ -51,4 +51,4 @@ const MainNavbar = () => {
   );
 };
 
-export default MainNavbar;
+export default Navbar;

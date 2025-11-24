@@ -4,15 +4,16 @@ import { FaUser, FaSearch, FaShoppingCart, FaHeart } from "react-icons/fa";
 
 const MainNavbar = () => {
   return (
-    <nav className="bg-white py-4">
-      <div className="container mx-auto max-w-[1440px] flex justify-between items-center">
+    <nav className="bg-white py-6 border-b border-[#E5E5E5]">
+      <div className="mx-auto max-w-[1440px] flex justify-between items-center px-4">
+
         {/* Logo */}
-        <div className="text-[24px] font-bold text-[#252B42]">
+        <div className="text-[24px] font-bold text-[#252B42] leading-none">
           Bandage
         </div>
 
         {/* Menu */}
-        <ul className="flex items-center gap-8 text-[16px] font-medium">
+        <ul className="flex items-center gap-[40px] text-[16px] font-medium leading-none">
           <li><Link href="/" className="text-[#252B42]">Home</Link></li>
 
           <li className="flex items-center gap-1">
@@ -27,21 +28,21 @@ const MainNavbar = () => {
         </ul>
 
         {/* Right actions */}
-        <div className="flex items-center gap-6 text-[16px]">
-          <Link href="/login" className="flex items-center gap-2 text-[#23A6F0] font-semibold">
-            <FaUser className="text-[#23A6F0]" />
+        <div className="flex items-center gap-[32px] text-[16px] font-semibold leading-none">
+          <Link href="/login" className="flex items-center gap-2 text-[#23A6F0]">
+            <FaUser className="text-[18px]" />
             Login / Register
           </Link>
 
-          <FaSearch className="text-[#23A6F0] text-[18px] cursor-pointer" />
+          <FaSearch className="text-[20px] text-[#23A6F0] cursor-pointer" />
 
           <div className="flex items-center gap-1 cursor-pointer text-[#23A6F0]">
-            <FaShoppingCart className="text-[18px]" />
+            <FaShoppingCart className="text-[20px]" />
             <span>1</span>
           </div>
 
           <div className="flex items-center gap-1 cursor-pointer text-[#23A6F0]">
-            <FaHeart className="text-[18px]" />
+            <FaHeart className="text-[20px]" />
             <span>1</span>
           </div>
         </div>

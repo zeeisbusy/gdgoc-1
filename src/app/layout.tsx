@@ -37,6 +37,7 @@ export default function RootLayout({
       >
         <Header />
         <Navbar />
+        <div className="border-b border-gray-200 my-4"></div>
         {children}
       </body>
     </html>

@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { FaUser, FaSearch, FaShoppingCart, FaHeart } from "react-icons/fa";
 
-const MainNavbar = () => {
+const Navbar = () => {
   return (
     <nav className="bg-white py-6 border-b border-[#E5E5E5]">
       <div className="mx-auto max-w-[1440px] flex justify-between items-center px-4">
@@ -17,8 +17,8 @@ const MainNavbar = () => {
           <li><Link href="/" className="text-[#737373]">Home</Link></li>
 
           <li className="flex items-center gap-1">
-            <Link href="/shop" className="text-[#252B42] font-semibold">Shop</Link>
-            <span className="text-[#252B42] text-[14px] font-semibold">▼</span>
+            <Link href="/shop" className="text-[#252B42]">Shop</Link>
+            <span className="text-[#252B42] text-[14px]">▼</span>
           </li>
 
           <li><Link href="/about" className="text-[#737373]">About</Link></li>
@@ -51,4 +51,4 @@ const MainNavbar = () => {
   );
 };
 
-export default MainNavbar;
+export default Navbar;
